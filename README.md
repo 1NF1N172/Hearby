@@ -24,6 +24,10 @@ Hearby is a small web app that plays what your device's microphone hears in your
 
 Results differ between devices and browsers, which decide the mic and speaker used, so not every combination is guaranteed.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/13766cd6-21e1-45c5-a778-afc5ab4d4ab8" alt="app" width="320" />
+</p>
+
 ---
 
 ## 🍎 iPhone
