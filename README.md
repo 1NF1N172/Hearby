@@ -1,6 +1,4 @@
 # 🎧 Hearby
-<img width="2315" height="416" alt="logo" src="https://github.com/user-attachments/assets/4325a1d7-d1b7-48d7-ba33-2c76a56688e0" />
-
 
 **Hear what is near your phone through your wireless headphones.**
 For iPhone, Android and computers.
@@ -9,7 +7,7 @@ For iPhone, Android and computers.
 |---|---|---|
 | App you need | iSH Shell (App Store) | Termux + Termux:Widget (F-Droid) |
 | Installer | `install_ios.sh` | `install_android.sh` |
-| Easy use | Tap **Hearby**, press **Start** | Tap **Hearby**, press **Start** |
+| Daily use | Tap **Hearby**, press **Start** | Tap **Hearby**, press **Start** |
 
 ---
 
@@ -23,10 +21,6 @@ Hearby is a small web app that plays what your device's microphone hears in your
 - **Simple:** one big button, a volume slider and a sound level bar.
 
 Results differ between devices and browsers, which decide the mic and speaker used, so not every combination is guaranteed.
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/13766cd6-21e1-45c5-a778-afc5ab4d4ab8" alt="app" width="320" />
-</p>
 
 ---
 
@@ -111,6 +105,8 @@ Open `http://localhost:8080`. Stop it with **Turn off app** or **Ctrl+C**.
 ---
 
 ## ⚠️ Good to know
+- Keep the phone **unlocked**, with the page open and the screen on.
 - Bluetooth adds a short delay and has limited range.
 - This is **not** a baby monitor or a medical hearing aid.
 - **Tell people when it is on.** Listening to others without their knowledge can be illegal.
+- Tested on Linux with a simulated microphone or stand-ins. **Not yet tested on a real iPhone or Android phone.**
